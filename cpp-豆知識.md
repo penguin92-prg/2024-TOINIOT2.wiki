@@ -16,7 +16,7 @@ C言語では`typedef`キーワードを用いて、
 では、次のような型の場合はどうだろうか  
 
 1. `typedef static const unsigned int scu_int`  
-2. `typedef *unsigned short int (*func)(int, int, const char*, ...);`  
+2. `typedef unsigned short int (*func)(int, int, const char*, ...);`  
 
 1つめの場合、複雑ではあるものの、`scu_int`が新しい型名であることはわかる。  
 だが、2つめに関してはどの部分が新しい型名なのかですら直感的にわかりにくく、コードの可読性が一気に落ちてしまう。  
