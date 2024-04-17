@@ -34,5 +34,7 @@ C言語では`typedef`キーワードを用いて、
 1. `using scu_int = static const unsigned int;`  
 2. `using func = unsigned short int (*)(int, int, const char*, ...);`
 
-となり、段違いに読みやすいコードを書くことができる。  
+となり、段違いに直感的で読みやすいコードを書くことができる。 
+このため、現在では`typedef`は推奨されておらず、代わりとして`using`を使用するのが好ましい。  
+
 結論 : using使おう！
