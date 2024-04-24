@@ -18,3 +18,5 @@
 [C++ 豆知識](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/cpp-%E8%B1%86%E7%9F%A5%E8%AD%98)
 
 [SM駆動とLAP駆動について](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/SM%E9%A7%86%E5%8B%95%E3%81%A8LAP%E9%A7%86%E5%8B%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
+[保護回路の仕組み](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E4%BF%9D%E8%AD%B7%E5%9B%9E%E8%B7%AF%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF)
