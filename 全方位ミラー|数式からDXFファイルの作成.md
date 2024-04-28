@@ -41,3 +41,10 @@ $` y = b \sqrt{ \frac{x^2}{a^2} + 1} `$ (マイナス側は必要ないため無
 > ⚠️スケールが異なっているため注意!
 
 4. 「修正」→「スケッチの尺度」、もしくは「修正」→「尺度」でスケールを欲しいスケールに変更し、保存する。
+
+## 参考リンク等
+
+* http://www.gnuplot.info/
+* https://sci-tech.ksc.kwansei.ac.jp/~osaki/students/gnu/save_png.html
+* http://www2.me.osakafu-u.ac.jp/fset/fset-goods-tech-info/%E3%81%B1%E3%81%9D%E3%81%93%E3%82%93%E3%81%AE%E3%81%B1/gnuplot-%E5%87%BA%E5%8A%9B%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%BD%A2%E5%BC%8F/
+* https://shoichimidorikawa.github.io/Lab/gnuplot/GNU-tutorial.pdf
