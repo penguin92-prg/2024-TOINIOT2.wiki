@@ -32,4 +32,4 @@ PWMの分解能（Arduinoは8bit）がそのままモーターのスピードに
 PWMの分解能（Arduinoは8bit）はモーターの回転速度には半分の分解能（Arduinoの場合は7bitになる）で出力されるため、SM駆動に比べると回転速度の分解能は悪い。
 
 ## 参考リンク
-(朱雀Lab. SM方式とLAP方式の違い)[https://www.note.suzakugiken.jp/?p=31#SM%E6%96%B9%E5%BC%8F%E3%81%A8LAP%E6%96%B9%E5%BC%8F%E3%81%AE%E9%81%95%E3%81%84]
+[朱雀Lab. SM方式とLAP方式の違い](https://www.note.suzakugiken.jp/?p=31#SM%E6%96%B9%E5%BC%8F%E3%81%A8LAP%E6%96%B9%E5%BC%8F%E3%81%AE%E9%81%95%E3%81%84)
