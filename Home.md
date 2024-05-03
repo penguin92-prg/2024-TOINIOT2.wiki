@@ -23,6 +23,4 @@
 
 ## maguronoosushi0807 執筆
 
-[C++ 豆知識 #01 型エイリアス](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/cpp%E8%B1%86%E7%9F%A5%E8%AD%98-%2301-%E5%9E%8B%E3%82%A8%E3%82%A4%E3%83%AA%E3%82%A2%E3%82%B9)
-
-[C++ 豆知識 #02 範囲for文](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/cpp%E8%B1%86%E7%9F%A5%E8%AD%98-%2302-%E7%AF%84%E5%9B%B2for%E6%96%87)
+[C++ 豆知識](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/cpp%E8%B1%86%E7%9F%A5%E8%AD%98-%2301-%E5%9E%8B%E3%82%A8%E3%82%A4%E3%83%AA%E3%82%A2%E3%82%B9)
