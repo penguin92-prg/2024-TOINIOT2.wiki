@@ -19,7 +19,9 @@
 
 [保護回路の仕組み](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E4%BF%9D%E8%AD%B7%E5%9B%9E%E8%B7%AF%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF)
 
-[全方位ミラー|数式からDXFファイルの作成](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E5%85%A8%E6%96%B9%E4%BD%8D%E3%83%9F%E3%83%A9%E3%83%BC%7C%E6%95%B0%E5%BC%8F%E3%81%8B%E3%82%89DXF%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90)
+[全方位ミラー設計のヒント](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E5%85%A8%E6%96%B9%E4%BD%8D%E3%83%9F%E3%83%A9%E3%83%BC%E8%A8%AD%E8%A8%88%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88)
+
+[回路豆知識](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E5%9B%9E%E8%B7%AF%E8%B1%86%E7%9F%A5%E8%AD%98)
 
 ## maguronoosushi0807 執筆
 
