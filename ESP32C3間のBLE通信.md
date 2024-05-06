@@ -21,8 +21,8 @@ BLE通信が可能な機器間では、まずペリフェラル機器が無線�
 　  
 　  
 # ESP32C3へのプログラミング
-## セントラル
-## ペリフェラル
+## セントラル側プログラム (クライアント)
+## ペリフェラル側プログラム (サーバー)
 
 # 参考
 https://monomonotech.jp/kurage/webbluetooth/ble_guide.html
