@@ -45,7 +45,7 @@ void setup(){
 <br>
 
 ## A : Wire.write(uint8_t data); <br> B : Wire.write(const uint8_t *data, size_t quantity);
-引数に指定したデータを送信バッファの末尾に追加する (主にマスターで使用)<br>
+引数に指定したデータを送信バッファの末尾に追加する (マスター・スレーブで使用)<br>
 他にも様々な関数がオーバーライドされているが、最終的にすべてこれに行き着く<br>
 ### 使い方
 ・A : 引数に送信するuint8_t型のデータを指定する<br>
