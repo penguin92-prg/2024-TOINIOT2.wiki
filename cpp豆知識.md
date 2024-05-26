@@ -1,3 +1,71 @@
+# cpp豆知識 #03 ヌルポインタ
+C言語の入門書などではポインタの初期化にNULLが使用されていることが多いですが、この方法にはいくつかの問題点があります。<br>
+まず、NULL自体について、多くのコンパイラでは下記のように0として定義されていたりします。<br>
+```c++
+#define NULL 0
+```
+定義自体には特に問題はありませんが、ポインタ演算に用いるとなると話は別です。<br>
+試しに下記のコードを実行してみると結果はどうなるでしょうか？<br>
+### test.cpp
+```c++
+#include<stdio.h>
+
+void func(int val){
+  printf("int\n");
+}
+void func(void* val){
+  printf("void*\n");
+}
+
+int main(){
+    func(10);
+    func(NULL);
+
+  return 0;
+}
+```
+### output<br>
+```
+int
+int
+```
+当たり前ですよね。コンパイラからするとNULLはただの0でしかないんですから。<br>
+
+このままポインタの初期化にNULLを使用していると、初期化したはずのヌルポインタにも値を書き込めてしまい、<br>
+意図せずメモリが破壊されてしまうなどの解析困難なバグの原因となります。<br>
+<br>
+そこで、C++11から追加された`nullptr`を用いる方法が推奨されます。<br>
+NULLをnullptrへ修正して再度さっきのコードを実行してみます。<br>
+### test.cpp
+```c++
+#include<stdio.h>
+
+void func(int val){
+  printf("int\n");
+}
+void func(void* val){
+  printf("void*\n");
+}
+
+int main(){
+    func(10);
+    func(nullptr);
+
+  return 0;
+}
+```
+### output<br>
+```
+int
+void*
+```
+見事nullptrをポインタとして認識してくれました。<br>
+このように、nullptrはNULLと違って正しくヌルポインタとして認識されるため、<br>
+<br>
+NULLの代わりとして積極的に使っていきましょう！<br>
+<br>
+<br>
+
 # cpp豆知識 #02 範囲for文
 ## 配列を吐き出す
 
