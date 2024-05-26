@@ -304,3 +304,8 @@ int main(){
     return 0;
 }
 ```
+
+# 参考<br>
+・I2C通信（Wireクラス） : https://www.renesas.com/jp/ja/products/gadget-renesas/reference/gr-kurumi/library-wire<br>
+<br>
+2024.05.26 maguronoosushi0807<br>
