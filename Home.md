@@ -26,3 +26,5 @@
 ## maguronoosushi0807 執筆
 
 [C++ 豆知識](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/cpp%E8%B1%86%E7%9F%A5%E8%AD%98)
+
+[Wire.hを用いたI2C通信のやり方・注意点](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/Wire.h%E3%82%92%E7%94%A8%E3%81%84%E3%81%9FI2C%E9%80%9A%E4%BF%A1%E3%81%AE%E3%82%84%E3%82%8A%E6%96%B9%E3%83%BB%E6%B3%A8%E6%84%8F%E7%82%B9)
