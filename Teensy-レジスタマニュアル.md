@@ -7,13 +7,10 @@
 > 参考: リファレンスドキュメント P.1161～
 
 ## ADC_SMPR1 | ADC sample time register 1
-![](./Wiki/Teensy-レジスタ/ADC_SMPR1/ADC_SMPR1-1.png)
-
-![](./Wiki/Teensy-レジスタ/ADC_SMPR1/ADC_SMPR1-2.png)
-
-![](./Wiki/Teensy-レジスタ/ADC_SMPR1/ADC_SMPR1-3.png)
-
-![](./Wiki/Teensy-レジスタ/ADC_SMPR1/ADC_SMPR1-4.png)
+![](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/blob/main/Wiki/Teensy-%E3%83%AC%E3%82%B8%E3%82%B9%E3%82%BF/ADC_SMPR1/ADC_SMPR1-1.png)
+![](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/blob/main/Wiki/Teensy-%E3%83%AC%E3%82%B8%E3%82%B9%E3%82%BF/ADC_SMPR1/ADC_SMPR1-2.png)
+![](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/blob/main/Wiki/Teensy-%E3%83%AC%E3%82%B8%E3%82%B9%E3%82%BF/ADC_SMPR1/ADC_SMPR1-3.png)
+![](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/blob/main/Wiki/Teensy-%E3%83%AC%E3%82%B8%E3%82%B9%E3%82%BF/ADC_SMPR1/ADC_SMPR1-4.png)
 
 ### Bit 31 | SMPPLUS
 0: ADC用クロックの速度を変更しない
@@ -33,13 +30,10 @@
 111: 640.5 クロック<br>
 
 ## ADC_SMPR2 | ADC sample time register 2
-![](Wiki/Teensy-レジスタ/ADC_SMPR2/ADC_SMPR2-1.png)
-
-![](Wiki/Teensy-レジスタ/ADC_SMPR2/ADC_SMPR2-2.png)
-
-![](Wiki/Teensy-レジスタ/ADC_SMPR2/ADC_SMPR2-3.png)
-
-![](Wiki/Teensy-レジスタ/ADC_SMPR2/ADC_SMPR2-4.png)
+![](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/blob/main/Wiki/Teensy-%E3%83%AC%E3%82%B8%E3%82%B9%E3%82%BF/ADC_SMPR2/ADC_SMPR2-1.png)
+![](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/blob/main/Wiki/Teensy-%E3%83%AC%E3%82%B8%E3%82%B9%E3%82%BF/ADC_SMPR2/ADC_SMPR2-2.png)
+![](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/blob/main/Wiki/Teensy-%E3%83%AC%E3%82%B8%E3%82%B9%E3%82%BF/ADC_SMPR2/ADC_SMPR2-3.png)
+![](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/blob/main/Wiki/Teensy-%E3%83%AC%E3%82%B8%E3%82%B9%E3%82%BF/ADC_SMPR2/ADC_SMPR2-4.png)
 
 ### Bit 26:0 | SMPx [2:0]
 各ADCチャンネルごとにサンプリング時間をソフト的に設定するビット。
