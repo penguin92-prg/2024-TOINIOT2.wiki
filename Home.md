@@ -11,24 +11,33 @@
 
 # 📚 分野別解説ページ
 
-## NearFactory 執筆
+## 💻 プログラム
 
-[PICマイコンのプログラムについて](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/PIC%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%81%AE%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+### 通信
 
-[SM駆動とLAP駆動について](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/SM%E9%A7%86%E5%8B%95%E3%81%A8LAP%E9%A7%86%E5%8B%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+[(執筆中) ESP32C3間のBLE通信 | maguronoosushi0807](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/ESP32C3%E9%96%93%E3%81%AEBLE%E9%80%9A%E4%BF%A1)
 
-[保護回路の仕組み](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E4%BF%9D%E8%AD%B7%E5%9B%9E%E8%B7%AF%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF)
+[Teensy4.1-AtMega2560間のUART通信 | maguronoosushi0807](https://github.com/nearfactory/2024-TOINIOT2/wiki/Teensy4.1%E2%80%90AtMega2560%E9%96%93%E3%81%AEUART%E9%80%9A%E4%BF%A1)
 
-[全方位ミラー設計のヒント](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E5%85%A8%E6%96%B9%E4%BD%8D%E3%83%9F%E3%83%A9%E3%83%BC%E8%A8%AD%E8%A8%88%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88)
+[Wire.hを用いたI2C通信のやり方・注意点 | maguronoosushi0807](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/Wire.h%E3%82%92%E7%94%A8%E3%81%84%E3%81%9FI2C%E9%80%9A%E4%BF%A1%E3%81%AE%E3%82%84%E3%82%8A%E6%96%B9%E3%83%BB%E6%B3%A8%E6%84%8F%E7%82%B9)
 
-[回路豆知識](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E5%9B%9E%E8%B7%AF%E8%B1%86%E7%9F%A5%E8%AD%98)
+### PICマイコン
+[PICマイコンのプログラムについて | Nearfactory](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/PIC%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%81%AE%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
-## maguronoosushi0807 執筆
+### 豆知識
+[C++ 豆知識 | maguronoosushi0807](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/cpp%E8%B1%86%E7%9F%A5%E8%AD%98)
 
-[C++ 豆知識](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/cpp%E8%B1%86%E7%9F%A5%E8%AD%98)
+## 🔌 回路
 
-[(執筆中) ESP32C3間のBLE通信](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/ESP32C3%E9%96%93%E3%81%AEBLE%E9%80%9A%E4%BF%A1)
+[保護回路の仕組み | Nearfactory](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E4%BF%9D%E8%AD%B7%E5%9B%9E%E8%B7%AF%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF)
 
-[Teensy4.1-AtMega2560間のUART通信](https://github.com/nearfactory/2024-TOINIOT2/wiki/Teensy4.1%E2%80%90AtMega2560%E9%96%93%E3%81%AEUART%E9%80%9A%E4%BF%A1)
+### 豆知識
+[回路豆知識 | Nearfactory](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E5%9B%9E%E8%B7%AF%E8%B1%86%E7%9F%A5%E8%AD%98)
 
-[Wire.hを用いたI2C通信のやり方・注意点](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/Wire.h%E3%82%92%E7%94%A8%E3%81%84%E3%81%9FI2C%E9%80%9A%E4%BF%A1%E3%81%AE%E3%82%84%E3%82%8A%E6%96%B9%E3%83%BB%E6%B3%A8%E6%84%8F%E7%82%B9)
+## 🎨 設計
+
+[全方位ミラー設計のヒント | Nearfactory](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E5%85%A8%E6%96%B9%E4%BD%8D%E3%83%9F%E3%83%A9%E3%83%BC%E8%A8%AD%E8%A8%88%E3%81%AE%E3%83%92%E3%83%B3%E3%83%88)
+
+## その他
+
+[SM駆動とLAP駆動について | Nearfactory](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/SM%E9%A7%86%E5%8B%95%E3%81%A8LAP%E9%A7%86%E5%8B%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
