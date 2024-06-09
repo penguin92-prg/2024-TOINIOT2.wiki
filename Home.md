@@ -30,6 +30,7 @@
 ## 🔌 回路
 
 * [保護回路の仕組み | Nearfactory](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E4%BF%9D%E8%AD%B7%E5%9B%9E%E8%B7%AF%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF)
+* [ローパス回路の仕組み | Nearfactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/%E3%83%AD%E3%83%BC%E3%83%91%E3%82%B9%E5%9B%9E%E8%B7%AF%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF)
 
 ### 豆知識
 * [回路豆知識 | Nearfactory](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E5%9B%9E%E8%B7%AF%E8%B1%86%E7%9F%A5%E8%AD%98)
