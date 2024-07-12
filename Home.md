@@ -28,7 +28,7 @@
 * [PICマイコンのプログラムについて | Nearfactory](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/PIC%E3%83%9E%E3%82%A4%E3%82%B3%E3%83%B3%E3%81%AE%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ### ブートローダー
-* [Atmega328P-PUへのブートローダーの書き込み | maguronooshisu0807](https://github.com/nearfactory/2024-TOINIOT2/wiki/Arduino-Uno%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E7%94%9FAtmega328P%E2%80%90PU%E3%81%B8%E3%81%AE%E3%83%96%E3%83%BC%E3%83%88%E3%83%AD%E3%83%BC%E3%83%80%E3%83%BC%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF)
+* [Atmega328P-PUへのブートローダーの書き込み | maguronooshisu0807](https://github.com/nearfactory/2024-TOINIOT2/wiki/Arduino-Uno%E3%82%92%E7%94%A8%E3%81%84%E3%81%9FAtmega328P%E2%80%90PU%E3%81%B8%E3%81%AE%E3%83%96%E3%83%BC%E3%83%88%E3%83%AD%E3%83%BC%E3%83%80%E3%83%BC%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF)
 
 ### 豆知識
 * [C++ 豆知識 | maguronoosushi0807](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/cpp%E8%B1%86%E7%9F%A5%E8%AD%98)
