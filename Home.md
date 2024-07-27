@@ -38,6 +38,7 @@
 ### 仕組み解説
 
 * [保護回路の仕組み | Nearfactory](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E4%BF%9D%E8%AD%B7%E5%9B%9E%E8%B7%AF%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF)
+
 * [ローパス回路の仕組み | Nearfactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/%E3%83%AD%E3%83%BC%E3%83%91%E3%82%B9%E5%9B%9E%E8%B7%AF%E3%81%AE%E4%BB%95%E7%B5%84%E3%81%BF)
 
 ### 豆知識
@@ -50,5 +51,7 @@
 ## その他
 
 * [SM駆動とLAP駆動について | Nearfactory](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/SM%E9%A7%86%E5%8B%95%E3%81%A8LAP%E9%A7%86%E5%8B%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
 * [ソレノイド使用の注意点 | Nearfactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/%E3%82%BD%E3%83%AC%E3%83%8E%E3%82%A4%E3%83%89%E4%BD%BF%E7%94%A8%E3%81%AE%E6%B3%A8%E6%84%8F%E7%82%B9)
+
 * [CNCフライス 使用方法 | Nearfactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/CNC%E3%83%95%E3%83%A9%E3%82%A4%E3%82%B9-%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
