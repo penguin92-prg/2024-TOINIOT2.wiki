@@ -55,3 +55,5 @@
 * [ソレノイド使用の注意点 | Nearfactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/%E3%82%BD%E3%83%AC%E3%83%8E%E3%82%A4%E3%83%89%E4%BD%BF%E7%94%A8%E3%81%AE%E6%B3%A8%E6%84%8F%E7%82%B9)
 
 * [CNCフライス 使用方法 | Nearfactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/CNC%E3%83%95%E3%83%A9%E3%82%A4%E3%82%B9-%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+
+* [モーターのノイズとその対策 | NearFactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AE%E3%83%8E%E3%82%A4%E3%82%BA%E3%81%A8%E3%81%9D%E3%81%AE%E5%AF%BE%E7%AD%96)
