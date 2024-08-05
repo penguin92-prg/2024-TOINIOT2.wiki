@@ -22,7 +22,7 @@
 * [Wire.hを用いたI2C通信のやり方・注意点 | maguronoosushi0807](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/Wire.h%E3%82%92%E7%94%A8%E3%81%84%E3%81%9FI2C%E9%80%9A%E4%BF%A1%E3%81%AE%E3%82%84%E3%82%8A%E6%96%B9%E3%83%BB%E6%B3%A8%E6%84%8F%E7%82%B9)
 
 ### センサ
-* [BNO055のキャリブレーションについて](https://github.com/nearfactory/2024-TOINIOT2/wiki/BNO055%E3%81%AE%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%96%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+* [BNO055のキャリブレーションについて | NearFactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/BNO055%E3%81%AE%E3%82%AD%E3%83%A3%E3%83%AA%E3%83%96%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ### レジスタ
 * [Teensy レジスタマニュアル | Nearfactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/Teensy-%E3%83%AC%E3%82%B8%E3%82%B9%E3%82%BF%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
