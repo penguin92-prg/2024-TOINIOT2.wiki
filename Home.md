@@ -36,6 +36,9 @@
 ### 豆知識
 * [C++ 豆知識 | maguronoosushi0807](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/cpp%E8%B1%86%E7%9F%A5%E8%AD%98)
 
+### その他
+* [ESP32使用方法まとめ | Nearfactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/ESP32%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%E3%81%BE%E3%81%A8%E3%82%81)
+
 ## 🔌 回路
 
 ### 仕組み解説
