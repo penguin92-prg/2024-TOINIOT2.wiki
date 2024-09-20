@@ -7,8 +7,6 @@
 
 [現時点での設計](https://a360.co/4b5pnYN)
 
-[使用部品一覧](https://github.com/Toiniot2-Wakayama/2024-TOINIOT2/wiki/%E4%BD%BF%E7%94%A8%E9%83%A8%E5%93%81%E4%B8%80%E8%A6%A7)
-
 [使用部品 @Notion](https://www.notion.so/9727ee15076d4d77822d51c2eb5754c7?v=32f2ffd27a1d44009da2b53e394082b6)
 
 # 📚 分野別解説ページ
