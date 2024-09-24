@@ -25,7 +25,7 @@ UnoのUSBを抜いてから、下の模式図の通りに配線する( コンデ
 [003] 配線の模式図 ( img : https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoToBreadboard/ ) <br>
 <br>
 ## 3.ブートローダー書き込み <br>
-UnoをPCに接続した後、書き込み装置からArduino as ISPを選択し、Atmega328P-PUへブートローダーを書き込む <br>
+UnoをPCに接続した後、ボードは書き込み対象のマイコンの種類を、書き込み装置はArduino as ISPを選択し、Atmega328P-PUへブートローダーを書き込む <br>
 <br>
 ![img-004](https://github.com/nearfactory/2024-TOINIOT2/assets/164456890/e3356304-2f53-4451-9105-14b1c1f884fb) <br>
 [004] ツール > 書き込み装置 > Arduino as ISP <br>
@@ -43,4 +43,5 @@ LEDが点滅したら書き込み成功 <br>
 <br>
 <br>
 # 参考文献
-・https://geek.tacoskingdom.com/blog/45
+* https://geek.tacoskingdom.com/blog/45
+* https://note.com/fisherkijima/n/nd7925a244047
