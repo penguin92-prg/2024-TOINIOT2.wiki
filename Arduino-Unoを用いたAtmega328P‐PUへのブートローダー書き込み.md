@@ -23,7 +23,11 @@ UnoのUSBを抜いてから、下の模式図の通りに配線する( コンデ
 <br>
 ![img-003](https://github.com/nearfactory/2024-TOINIOT2/assets/164456890/9196de1c-0cd9-49b0-9564-55fe45c3f37f) <br>
 [003] 配線の模式図 ( img : https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoToBreadboard/ ) <br>
-<br>
+> ### on Arduino Uno
+> SCK:  13<br>
+> MISO: 12<br>
+> MOSI: 11<br>
+> RST:  10<br>
 ## 3.ブートローダー書き込み <br>
 UnoをPCに接続した後、ボードは書き込み対象のマイコンの種類を、書き込み装置はArduino as ISPを選択し、Atmega328P-PUへブートローダーを書き込む <br>
 <br>
@@ -32,6 +36,7 @@ UnoをPCに接続した後、ボードは書き込み対象のマイコンの種
 <br>
 ![img-005](https://github.com/nearfactory/2024-TOINIOT2/assets/164456890/e851c44b-9897-42f6-b7a0-c99456f1953e) <br>
 [005] ツール > ブートローダを書き込む <br>
+> **ブートローダー書き込みの前に必ず一度 PC と Arduino Uno との接続線を抜き差しすること!**<br>
 <br>
 ## 4.Lチカで動作確認 <br>
 Uno上のマイコンをブートローダーを書き込んだAtmega328P-PUに載せ替え、Lチカプログラムを書き込んでから、ビルトインLEDが点滅するかを確認する <br>
