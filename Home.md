@@ -39,6 +39,8 @@
 ### その他
 * [ESP32使用方法まとめ | Nearfactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/ESP32%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95%E3%81%BE%E3%81%A8%E3%82%81)
 
+* [UnitCamS3使用方法まとめ | NearFactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/UnitCamS3%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%81%AA%E3%81%A9)
+
 ## 🔌 回路
 
 ### 仕組み解説
