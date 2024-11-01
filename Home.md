@@ -5,7 +5,9 @@
 
 # ✅ 重要ページ
 
-[現時点での設計](https://a360.co/4b5pnYN)
+[現時点での設計 | 002](https://a360.co/4b5pnYN)
+
+[現時点での設計 | 003](https://a360.co/3Ao4wUg)
 
 [使用部品 @Notion](https://www.notion.so/9727ee15076d4d77822d51c2eb5754c7?v=32f2ffd27a1d44009da2b53e394082b6)
 
