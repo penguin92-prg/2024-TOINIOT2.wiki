@@ -43,6 +43,8 @@
 
 * [UnitCamS3の使い方など | NearFactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/UnitCamS3%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%81%AA%E3%81%A9)
 
+* [Pixy2.1使用に関する注意 | NearFactory](https://github.com/nearfactory/2024-TOINIOT2/wiki/Pixy2.1%E4%BD%BF%E7%94%A8%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%B3%A8%E6%84%8F)
+
 ## 🔌 回路
 
 ### 仕組み解説
